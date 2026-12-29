@@ -1,0 +1,127 @@
+/* =========================================
+   Import TailwindCSS
+========================================= */
+@import "tailwindcss";
+
+/* =========================================
+   ANIMORA PROBIOTIC THEME VARIABLES
+   Theme: Forest Green (Main) + Bio-Lime (Secondary) + Golden Yellow (Accent)
+========================================= */
+:root {
+  /* Core Background System */
+  --background: 0 0% 100%;
+  --foreground: 210 40% 12%; 
+
+
+  /* BRAND PRIMARY SYSTEM (Deep Scientific Greens) */
+  --color-primary: #0b3d2e;          /* Executive Forest */
+  --color-primary-soft: #145c45;     /* Elevated Hover Green */
+  --color-primary-light: #e6f4ef;    /* Subtle Section Background */
+
+  /* Growth / Biotech Green */
+  --color-secondary: #1f9d55;        /* Refined Bio Green */
+  --color-secondary-hover: #157347;
+  --text-secondary: #1f9d55;           /* For links and highlights */ 
+
+  /* EXECUTIVE GOLD SYSTEM (Premium Accent) */
+  --color-gold: #c6a84f;             /* Muted Executive Gold */
+  --color-gold-light: #f5edd6;       /* Soft Gold Background */
+  --color-gold-strong: #b8932f;      /* Premium CTA Gold */
+
+  /* PROFESSIONAL NEUTRALS */
+  --color-neutral-900: #0f172a;
+  --color-neutral-700: #334155;
+  --color-neutral-500: #64748b;
+  --color-neutral-200: #e2e8f0;
+  --color-neutral-100: #f1f5f9;
+
+  /* GLASS & DEPTH SYSTEM */
+  --bg-input: #f8fafc;
+  --border-soft: #e5e7eb;
+  --radius: 1.5rem;
+
+  --glass-shadow: 0 10px 40px rgba(11, 61, 46, 0.06);
+
+  /* Section Depth Layers */
+  --section-soft-green: #f0f9f4;
+  --section-light-gold: #faf6e9;
+}
+
+/* =========================================
+   BASE STYLES
+========================================= */
+@layer base {
+  body {
+    background-color: #ffffff !important;
+    color: var(--color-neutral-700);
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    color: var(--color-primary);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+}
+
+/* =========================================
+   UTILITY CLASSES
+========================================= */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white !important;
+  padding: 1rem 2.5rem;
+  font-weight: 700;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-secondary);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(31, 157, 85, 0.3);
+}
+
+.btn-gold {
+  background-color: var(--color-gold);
+  color: white !important;
+  padding: 1rem 2.5rem;
+  font-weight: 700;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+  background-color: var(--color-gold-strong);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(198, 168, 79, 0.3);
+}
+
+.card-professional {
+  background: white;
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--glass-shadow);
+  border-radius: var(--radius);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Helper for sections with dark backgrounds */
+.text-on-dark h1, 
+.text-on-dark h2, 
+.text-on-dark h3, 
+.text-on-dark h4 {
+  color: white !important;
+}
+
+.text-on-dark p {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
